@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TapCopy</string>
+    <string name="accessibility_description">Reads visible text from supported app interfaces when activated with a quick Volume Down double press.</string>
+</resources>
